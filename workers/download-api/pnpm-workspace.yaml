@@ -6,3 +6,4 @@ allowBuilds:
   workerd: true
 overrides:
   undici@<7.29.0: 8.13.1
+  ws@>=8.0.0 <8.23.0: ^8.23.0
