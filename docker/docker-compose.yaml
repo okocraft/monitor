@@ -19,7 +19,7 @@ services:
       timeout: 5s
       retries: 3
   monitor_db_migration:
-    image: arigaio/atlas:1.4.3-community-alpine@sha256:b61c4964610386635f4b4367d6c80dc43759550389aae3e6adc77e2096c61d9b
+    image: arigaio/atlas:1.4.4-community-alpine@sha256:0f643d705f6be6057518cc2c70503bce984bc58094aef1cb544337675af66308
     command: >
       schema apply
       --auto-approve
