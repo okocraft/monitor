@@ -11,11 +11,11 @@
 		"check": "biome check ./",
 		"fix": "biome check --write ./"
 	},
-	"packageManager": "pnpm@12.26.0",
+	"packageManager": "pnpm@12.27.0",
 	"devDependencies": {
-		"@cloudflare/workers-types": "5.20261201.1",
-		"@biomejs/biome": "2.6.9",
+		"@cloudflare/workers-types": "5.20261203.1",
+		"@biomejs/biome": "2.6.10",
 		"typescript": "7.0.2",
-		"wrangler": "4.170.0"
+		"wrangler": "4.171.0"
 	}
 }
