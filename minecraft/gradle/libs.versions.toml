@@ -19,7 +19,7 @@ gradle-plugins = "1.10.0"
 
 # platform api
 paper = "26.3.build.277-stable"
-velocity = "4.4.0"
+velocity = "4.4.1"
 
 [libraries]
 
