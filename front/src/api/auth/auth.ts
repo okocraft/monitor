@@ -226,8 +226,7 @@ export type linkWithGoogleResponseError = linkWithGoogleResponse406 & {
 };
 
 export type linkWithGoogleResponse =
-    | linkWithGoogleResponseSuccess
-    | linkWithGoogleResponseError;
+    linkWithGoogleResponseSuccess | linkWithGoogleResponseError;
 
 export const getLinkWithGoogleUrl = (loginKey: string) => {
     return `/auth/google/link/${loginKey}`;
@@ -336,8 +335,7 @@ export type loginWithGoogleResponseError = loginWithGoogleResponse406 & {
 };
 
 export type loginWithGoogleResponse =
-    | loginWithGoogleResponseSuccess
-    | loginWithGoogleResponseError;
+    loginWithGoogleResponseSuccess | loginWithGoogleResponseError;
 
 export const getLoginWithGoogleUrl = () => {
     return `/auth/google/login`;
@@ -550,8 +548,7 @@ export type refreshAccessTokenResponseError = refreshAccessTokenResponse401 & {
 };
 
 export type refreshAccessTokenResponse =
-    | refreshAccessTokenResponseSuccess
-    | refreshAccessTokenResponseError;
+    refreshAccessTokenResponseSuccess | refreshAccessTokenResponseError;
 
 export const getRefreshAccessTokenUrl = () => {
     return `/auth/refresh`;
