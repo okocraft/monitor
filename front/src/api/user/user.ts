@@ -49,8 +49,7 @@ export type getUsersByIdsResponseError = (
 };
 
 export type getUsersByIdsResponse =
-    | getUsersByIdsResponseSuccess
-    | getUsersByIdsResponseError;
+    getUsersByIdsResponseSuccess | getUsersByIdsResponseError;
 
 export const getGetUsersByIdsUrl = () => {
     return `/users`;
