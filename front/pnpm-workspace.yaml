@@ -6,3 +6,6 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - cross-spawn@7.1.0
+
+overrides:
+  js-yaml@>=4.0.0 <4.3.3: ^4.3.3
