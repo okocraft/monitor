@@ -18,7 +18,7 @@ run-task = "3.2.0"
 gradle-plugins = "1.10.0"
 
 # platform api
-paper = "26.4.1.build.90-beta"
+paper = "26.4.1.build.94-beta"
 velocity = "4.4.1"
 
 [libraries]
